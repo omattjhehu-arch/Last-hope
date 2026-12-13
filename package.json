@@ -1,0 +1,9 @@
+{
+  "name": "last-hope-top10-stockfish17",
+  "version": "1.0.0",
+  "description": "Last Hope Chess Engine powered by native multi-core Stockfish 17",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
